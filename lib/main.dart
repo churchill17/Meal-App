@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:meal_app/models/category.dart';
 import 'package:meal_app/providers/meals.dart';
+import 'package:meal_app/screens/added_products_screen.dart';
 import 'package:meal_app/screens/meal_screen.dart';
+import 'package:meal_app/screens/user-products_screen.dart';
 import 'package:meal_app/widgets/new_category.dart';
 import './screens/splash_screen.dart';
 import 'package:provider/provider.dart';
@@ -147,8 +149,14 @@ class _MyAppState extends State<MyApp> {
     return MultiProvider(
       providers: [
         ChangeNotifierProvider.value(value: Auth()),
-        ChangeNotifierProvider.value(value: Products()),
-        ChangeNotifierProvider.value(value: Meals()),
+        ChangeNotifierProxyProvider<Auth, Products>(
+          create: (ctx) => Products('', '', []),
+          update: (ctx, auth, previousProducts) => Products(
+            auth.token as String?,
+            auth.userId as String?,
+            previousProducts == null ? [] : previousProducts.items,
+          ),
+        ),
       ],
       child: Consumer<Auth>(
         builder: (ctx, auth, _) => MaterialApp(
@@ -185,6 +193,8 @@ class _MyAppState extends State<MyApp> {
           routes: {
             // '/': (ctx) => LoginPage(_addNewLoginDetails),
             EditProductScreen.routeName: (context) => EditProductScreen(),
+            UserProductsScreen.routeName: (context) => UserProductsScreen(),
+            AddedProductsScreen.routeName: (context) => AddedProductsScreen(),
             AuthScreen.routeName: (context) => AuthScreen(),
             LoginPage.routeName: (context) => LoginPage(_addNewLoginDetails),
             NewCategory.routeName: (context) => NewCategory(_addNewCategory),
