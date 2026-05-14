@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:meal_app/screens/meal_screen.dart';
+import 'package:meal_app/screens/edit_product_screen.dart';
 import '../screens/categories_screen.dart';
 
 import '../widgets/main_drawer.dart';

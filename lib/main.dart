@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:meal_app/models/category.dart';
 import 'package:meal_app/providers/meals.dart';
 import 'package:meal_app/screens/added_products_screen.dart';
-import 'package:meal_app/screens/meal_screen.dart';
+import 'package:meal_app/screens/edit_product_screen.dart';
 import 'package:meal_app/screens/user-products_screen.dart';
 import 'package:meal_app/widgets/new_category.dart';
 import './screens/splash_screen.dart';
@@ -11,7 +11,7 @@ import 'package:provider/provider.dart';
 import 'providers/auth.dart';
 import 'providers/products.dart';
 import './widgets/login_page.dart';
-import 'screens/new_meal_screen.dart';
+import 'screens/meal_screen.dart';
 import './screens/admin-categories_screen.dart';
 import './screens/admin-tab_screen.dart';
 
@@ -173,7 +173,7 @@ class _MyAppState extends State<MyApp> {
                     // body2: TextStyle(
                     //   color: Color.fromRGBO(20, 51, 51, 1),
                     // ),
-                    subtitle1: TextStyle(
+                    titleLarge: TextStyle(
                   fontSize: 20,
                   fontFamily: 'RobotoCondensed',
                   fontWeight: FontWeight.bold,
@@ -198,7 +198,7 @@ class _MyAppState extends State<MyApp> {
             AuthScreen.routeName: (context) => AuthScreen(),
             LoginPage.routeName: (context) => LoginPage(_addNewLoginDetails),
             NewCategory.routeName: (context) => NewCategory(_addNewCategory),
-            NewMealScreen.routeName: (context) => NewMealScreen(),
+            MealScreen.routeName: (context) => MealScreen(),
             AdminTabsScreen.routeName: (context) =>
                 AdminTabsScreen(_favoriteMeals),
             TabsScreen.routeName: (context) => TabsScreen(_favoriteMeals),

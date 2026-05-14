@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:meal_app/providers/meal.dart';
-import 'package:meal_app/screens/new_meal_screen.dart';
+import 'package:meal_app/screens/meal_screen.dart';
 
 class Meals with ChangeNotifier {
   List<Meal> _items = [

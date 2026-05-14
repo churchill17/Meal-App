@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:meal_app/screens/new_meal_screen.dart';
+import 'package:meal_app/screens/meal_screen.dart';
 
 import '../widgets/meal_item.dart';
 import '../models/created_meal.dart';
@@ -56,7 +56,7 @@ class _CategoryMealsScreenState extends State<CategoryMealsScreen> {
           IconButton(
               onPressed: () {
                 Navigator.of(context)
-                    .pushReplacementNamed(NewMealScreen.routeName);
+                    .pushReplacementNamed(MealScreen.routeName);
               },
               icon: Icon(Icons.add))
         ],

@@ -151,6 +151,12 @@ class _AuthCardState extends State<AuthCard> {
         errorMessage = 'Could not find a user with that email address';
       } else if (error.toString().contains('INVALID_PASSWORD')) {
         errorMessage = 'Invalid password';
+      } else if (error.toString().contains('INVALID_LOGIN_CREDENTIALS')) {
+        errorMessage = 'Invalid email or password';
+      } else if (error.toString().contains('TOO_MANY_ATTEMPTS_TRY_LATER')) {
+        errorMessage = 'Too many failed attempts. Please try again later';
+      } else if (error.toString().contains('USER_DISABLED')) {
+        errorMessage = 'This account has been disabled';
       }
       _showErrorDialog(errorMessage);
     } catch (error) {

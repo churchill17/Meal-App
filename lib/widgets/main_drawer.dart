@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:meal_app/screens/added_products_screen.dart';
+import 'package:meal_app/screens/edit_product_screen.dart';
 import 'package:meal_app/screens/user-products_screen.dart';
 import '../screens/auth_screen.dart';
 import '../screens/tabs_screen.dart';
@@ -54,6 +55,10 @@ class MainDrawer extends StatelessWidget {
           }),
           buildListTile('Filters', Icons.settings, () {
             Navigator.of(context).pushReplacementNamed(FiltersScreen.routeName);
+          }),
+          buildListTile('Add Products', Icons.add, () {
+            Navigator.of(context)
+                .pushReplacementNamed(EditProductScreen.routeName);
           }),
           buildListTile('Added Products', Icons.add, () {
             Navigator.of(context)

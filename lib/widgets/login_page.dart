@@ -1,7 +1,7 @@
+// Flutter code for a Login Page
 import 'package:flutter/material.dart';
 import '../screens/admin-tab_screen.dart';
 import '../screens/tabs_screen.dart';
-// import './screens/categories_screen.dart';
 import '../models/login_details.dart';
 
 class LoginPage extends StatefulWidget {
@@ -62,7 +62,7 @@ class _LoginPageState extends State<LoginPage> {
       } else {
         if (enteredEmail != _userDetails[0].email &&
             enteredPassword != _userDetails[0].password) {
-          error = 'Your email and Password are wrong'; 
+          error = 'Your email and Password are wrong';
         } else {
           error = '';
         }

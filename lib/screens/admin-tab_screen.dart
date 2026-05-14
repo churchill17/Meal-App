@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import '../models/category.dart';
 import '../widgets/new_category.dart';
 import '/screens/admin-categories_screen.dart';
-import 'new_meal_screen.dart';
+import 'meal_screen.dart';
 import '../widgets/admin-main_drawer.dart';
 import './admin-favorites_screen.dart';
 import '../models/created_meal.dart';

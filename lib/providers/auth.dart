@@ -31,7 +31,7 @@ class Auth with ChangeNotifier {
   Future<void> _authenticate(
       String email, String password, String urlSegment) async {
     final url = Uri.parse(
-        'https://identitytoolkit.googleapis.com/v1/accounts:$urlSegment?key=AIzaSyDcGkYMFly7t-G7vZhrdXgE5Aff8IoCsU0');
+        'https://identitytoolkit.googleapis.com/v1/accounts:$urlSegment?key=AIzaSyCM6FshR7Kkzllh3KzwCigjaaYUY8lpShU');
     try {
       final response = await http.post(
         url,
@@ -40,6 +40,7 @@ class Auth with ChangeNotifier {
       );
 
       final responseData = json.decode(response.body);
+      print('DEBUG: Auth response body: ' + response.body);
 
       if (responseData['error'] != null) {
         throw HttpException(responseData['error']['message']);
