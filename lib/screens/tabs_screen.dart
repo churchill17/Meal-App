@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:meal_app/screens/edit_product_screen.dart';
 import '../screens/categories_screen.dart';
 
 import '../widgets/main_drawer.dart';
@@ -48,13 +47,6 @@ class _TabsScreenState extends State<TabsScreen> {
       appBar: AppBar(
         title: Text(_pages![_selectedPageIndex]['title'] as String),
         actions: <Widget>[
-          IconButton(
-            onPressed: () {
-              Navigator.of(context)
-                  .pushReplacementNamed(EditProductScreen.routeName);
-            },
-            icon: Icon(Icons.add),
-          )
         ],
       ),
       drawer: MainDrawer(),

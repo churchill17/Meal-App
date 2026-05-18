@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:meal_app/screens/meal_screen.dart';
 
 import '../widgets/meal_item.dart';
 import '../models/created_meal.dart';
@@ -52,14 +51,7 @@ class _CategoryMealsScreenState extends State<CategoryMealsScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(categoryTitle!),
-        actions: [
-          IconButton(
-              onPressed: () {
-                Navigator.of(context)
-                    .pushReplacementNamed(MealScreen.routeName);
-              },
-              icon: Icon(Icons.add))
-        ],
+        actions: [],
       ),
       body: ListView.builder(
         itemBuilder: (ctx, index) {
