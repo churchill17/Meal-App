@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:meal_app/models/category.dart';
-
+// import 'package:meal_app/providers/meals.dart';
+import 'package:meal_app/screens/added_products_screen.dart';
+import 'package:meal_app/screens/edit_product_screen.dart';
+import 'package:meal_app/screens/user-products_screen.dart';
+import 'package:meal_app/widgets/new_category.dart';
 import './screens/splash_screen.dart';
 import 'package:provider/provider.dart';
 
