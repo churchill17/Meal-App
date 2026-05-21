@@ -92,7 +92,7 @@ class MealItem extends StatelessWidget {
                   ),
                 ),
                 Positioned(
-                  bottom: 10,
+                  bottom: 20,
                   right: 10,
                   child: Container(
                     width: 300,
